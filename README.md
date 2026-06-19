@@ -1,4 +1,4 @@
-# Times of India News Agent - Multi-Agent Architecture
+# News Agent - Multi-Agent Architecture
 
 ## Overview
 
