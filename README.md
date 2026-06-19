@@ -127,7 +127,7 @@ User Voice Output
   - `search_by_category(category)` - Exact category filter
   - `get_article_by_id(article_id)` - Direct lookup
 - **Context Injection**: Results formatted and added to chat context
-- **RAG Log Format**: `[HEADLINE RAG] ✅ 5 articles mile`
+- **RAG Log Format**: `[HEADLINE RAG] 5 articles mile`
 
 **4. Function Tools**
 - Agent-specific tools invoked by LLM when needed
